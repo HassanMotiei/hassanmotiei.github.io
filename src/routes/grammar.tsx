@@ -1,0 +1,3 @@
+import { createFileRoute } from "@tanstack/react-router";
+import { GrammarPage } from "@/components/feature-pages";
+export const Route = createFileRoute("/grammar")({ head: () => ({ meta: [{ title: "گرامر — English Passport" }, { name: "description", content: "کتابخانه قابل ویرایش گرامر انگلیسی." }, { property: "og:title", content: "گرامر — English Passport" }, { property: "og:description", content: "مطالعه و مدیریت مباحث گرامر." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary" }] }), component: GrammarPage });

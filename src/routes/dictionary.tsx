@@ -1,0 +1,3 @@
+import { createFileRoute } from "@tanstack/react-router";
+import { DictionaryPage } from "@/components/feature-pages";
+export const Route = createFileRoute("/dictionary")({ head: () => ({ meta: [{ title: "دیکشنری — English Passport" }, { name: "description", content: "دیکشنری واژگان دوره با مثال و مرور." }, { property: "og:title", content: "دیکشنری — English Passport" }, { property: "og:description", content: "جست‌وجو و مرور واژگان انگلیسی." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary" }] }), component: DictionaryPage });

@@ -1,0 +1,3 @@
+import { createFileRoute } from "@tanstack/react-router";
+import { ToolsPage } from "@/components/feature-pages";
+export const Route = createFileRoute("/tools")({ head: () => ({ meta: [{ title: "ابزارها — English Passport" }, { name: "description", content: "ابزارهای تمرین شنیداری، گفتار و مدیریت اطلاعات English Passport." }, { property: "og:title", content: "ابزارها — English Passport" }, { property: "og:description", content: "تمرین شنیداری و گفتار، پشتیبان‌گیری و مدیریت اطلاعات English Passport." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary" }] }), component: ToolsPage });

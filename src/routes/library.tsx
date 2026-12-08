@@ -1,0 +1,3 @@
+import { createFileRoute } from "@tanstack/react-router";
+import { LibraryPage } from "@/components/feature-pages";
+export const Route = createFileRoute("/library")({ head: () => ({ meta: [{ title: "کتابخانه — English Passport" }, { name: "description", content: "کتابخانه یکپارچه محتوای آموزشی." }, { property: "og:title", content: "کتابخانه — English Passport" }, { property: "og:description", content: "دسترسی به گرامر، واژگان، یادداشت و زیرنویس." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary" }] }), component: LibraryPage });

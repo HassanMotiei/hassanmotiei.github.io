@@ -1,0 +1,32 @@
+{
+  "app": "English Passport PWA",
+  "exportVersion": 1,
+  "exportedAt": "2026-11-01T00:00:00.000Z",
+  "state": {
+    "completed": [
+      1,
+      2
+    ],
+    "metrics": {
+      "1": {
+        "listening": 70
+      }
+    },
+    "tasks": {
+      "1": {
+        "0": true,
+        "output": true
+      }
+    },
+    "notes": {
+      "1": "fixture note"
+    },
+    "doneAt": {
+      "2": "2026-11-01T00:00:00.000Z"
+    },
+    "dayEdits": {},
+    "journal": {},
+    "tools": {},
+    "startDate": null
+  }
+}
