@@ -1,3 +1,0 @@
-import { createFileRoute } from "@tanstack/react-router";
-import { NotesPage } from "@/components/feature-pages";
-export const Route = createFileRoute("/notes")({ head: () => ({ meta: [{ title: "یادداشت‌ها — English Passport" }, { name: "description", content: "دفترچه شخصی یادگیری زبان." }, { property: "og:title", content: "یادداشت‌ها — English Passport" }, { property: "og:description", content: "یادداشت‌ها و پوشه‌های شخصی مطالعه." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary" }] }), component: NotesPage });

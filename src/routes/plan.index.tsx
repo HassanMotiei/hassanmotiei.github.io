@@ -1,3 +1,0 @@
-import { createFileRoute } from "@tanstack/react-router";
-import { PlanPage } from "@/components/plan-pages";
-export const Route = createFileRoute("/plan/")({ head: () => ({ meta: [{ title: "نقشه راه ۷۲۰ روزه — English Passport" }, { name: "description", content: "برنامه روزانه ۷۲۰ روزه با ۲۴ مرحله، نقاط ارزیابی، نمودار پیشرفت و پومودورو." }, { property: "og:title", content: "نقشه راه ۷۲۰ روزه — English Passport" }, { property: "og:description", content: "مسیر روزانه از A1 به سمت تسلط پیشرفته." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary" }] }), component: PlanPage });

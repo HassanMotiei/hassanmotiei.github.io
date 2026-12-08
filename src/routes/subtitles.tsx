@@ -1,3 +1,0 @@
-import { createFileRoute } from "@tanstack/react-router";
-import { SubtitlesPage } from "@/components/feature-pages";
-export const Route = createFileRoute("/subtitles")({ head: () => ({ meta: [{ title: "زیرنویس — English Passport" }, { name: "description", content: "تطبیق زیرنویس انگلیسی و فارسی." }, { property: "og:title", content: "زیرنویس — English Passport" }, { property: "og:description", content: "ساخت و ذخیره جدول‌های زیرنویس دوزبانه." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary" }] }), component: SubtitlesPage });
