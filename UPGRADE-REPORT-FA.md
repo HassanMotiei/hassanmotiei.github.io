@@ -72,3 +72,13 @@ bun run build
 - ثبت همچنان در محیط توسعه، iframe و میزبان اختصاصی `id-preview--` غیرفعال است.
 - بررسی دوباره: ۷۲/۷۲ بررسی parity، ۷ بررسی پوسته موبایل و `node --check public/sw.js` موفق شدند.
 - برای فعال‌شدن روی گوشی، همین اصلاح باید روی همان دامنه منتشر شود؛ بسته ZIP به‌تنهایی نسخه نصب‌شده Chrome را به‌روزرسانی نمی‌کند. پس از انتشار، سایت را آنلاین باز کنید، چند لحظه برای نصب/فعال‌شدن worker صبر کنید و سپس یک‌بار برنامه را ببندید و باز کنید.
+
+## رفع نمایش در GitHub Pages
+بررسی مستقیم `https://hassanmotiei.github.io/` نشان داد که GitHub Pages صفحه README را نمایش می‌دهد، نه اپلیکیشن. مخزن سورس TanStack Start را دارد اما workflow ساخت و انتشار Pages نداشت؛ Pages نمی‌تواند سورس برنامه را مستقیماً اجرا کند.
+- TanStack Start روی حالت SPA برای میزبانی ایستا تنظیم شد.
+- workflow در `.github/workflows/pages.yml` اضافه شد تا روی main build بگیرد و `.output/public` را به GitHub Pages منتشر کند.
+- اسکریپت آماده‌سازی خروجی `404.html` را از shell می‌سازد تا مسیرهای مستقیم و refreshهای داخل برنامه به SPA برسند.
+- `.nojekyll` اضافه شد تا GitHub Pages فایل‌های خروجی را از مسیر پردازش Jekyll عبور ندهد.
+- اعتبارسنجی محتوا، ۷۲ بررسی parity، ۷ بررسی پوسته موبایل، بررسی نحوی اسکریپت انتشار و JSON پکیج موفق بودند.
+
+**انتشار زنده از این محیط انجام نشد.** باید این فایل‌ها در مخزن GitHub باشند و در Settings → Pages، منبع انتشار روی GitHub Actions قرار گیرد. پس از push به main، workflow سایت را منتشر می‌کند. مستندات TanStack: https://tanstack.com/start/latest/docs/framework/react/guide/spa-mode و https://tanstack.com/start/latest/docs/framework/react/guide/static-prerendering.

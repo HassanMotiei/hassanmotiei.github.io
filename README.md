@@ -27,6 +27,14 @@ bun run test:markdown
 
 Run the TypeScript check, lint and production build before deployment. The content/parity/performance scripts are additional project checks.
 
+## GitHub Pages deployment
+
+This TanStack Start app is configured to build as a static SPA for GitHub Pages. The workflow at `.github/workflows/pages.yml` builds on pushes to `main`, creates a `404.html` fallback for direct route visits, and deploys `.output/public`.
+
+In the repository, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. Then push this project to `main` or run the workflow manually under **Actions**. The first workflow run can fail until the Pages source is switched to GitHub Actions.
+
+The app's service worker and manifest use root paths, which match the `https://<user>.github.io/` user-site domain. Keep the repository name `hassanmotiei.github.io` for that root-domain deployment.
+
 ## Restoring your legacy workspace
 
 1. Open the application and go to **Tools → Restore full backup**.
