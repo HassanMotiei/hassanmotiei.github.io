@@ -1,0 +1,3 @@
+import { createFileRoute } from "@tanstack/react-router";
+import { QuizPage } from "@/components/feature-pages";
+export const Route = createFileRoute("/quiz")({ head: () => ({ meta: [{ title: "آزمون — English Passport" }, { name: "description", content: "آزمون تعاملی زبان انگلیسی." }, { property: "og:title", content: "آزمون — English Passport" }, { property: "og:description", content: "ارزیابی آموخته‌های دوره." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary" }] }), component: QuizPage });

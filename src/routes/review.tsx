@@ -1,0 +1,3 @@
+import { createFileRoute } from "@tanstack/react-router";
+import { ReviewPage } from "@/components/feature-pages";
+export const Route = createFileRoute("/review")({ head: () => ({ meta: [{ title: "مرور هوشمند — English Passport" }, { name: "description", content: "کارت‌های مرور هوشمند واژگان." }, { property: "og:title", content: "مرور هوشمند — English Passport" }, { property: "og:description", content: "تمرین روزانه واژگان انگلیسی." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary" }] }), component: ReviewPage });
